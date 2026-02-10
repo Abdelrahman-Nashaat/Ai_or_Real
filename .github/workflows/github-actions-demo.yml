@@ -1,0 +1,12 @@
+name: GitHub Actions Demo
+
+on: [push]
+
+jobs:
+  Explore-GitHub-Actions:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello from GitHub Actions"
+      - name: Check out repository code
+        uses: actions/checkout@v4
+      - run: ls
